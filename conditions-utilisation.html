@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Conditions d'utilisation, Guigui YouTube MCP</title>
+<style>
+  :root { color-scheme: light dark; --encre:#141517; --doux:#5b6068; --fond:#fbfbfa;
+          --carte:#ffffff; --trait:#e6e6e3; --accent:#7a3410; }
+  @media (prefers-color-scheme: dark) {
+    :root { --encre:#eceef0; --doux:#a2a8b2; --fond:#121316; --carte:#1a1c20;
+            --trait:#2a2d33; --accent:#f5c48a; }
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--fond); color:var(--encre);
+         font:16px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+         padding:0 18px; }
+  main { max-width:760px; margin:0 auto; padding:48px 0 80px; }
+  h1 { font-size:2em; line-height:1.2; margin:0 0 6px; letter-spacing:-.02em; }
+  h2 { font-size:1.22em; margin:44px 0 12px; letter-spacing:-.01em; }
+  .chapeau { color:var(--doux); margin:0 0 6px; }
+  .maj { color:var(--doux); font-size:.9em; }
+  .carte { background:var(--carte); border-radius:14px; padding:20px 22px; margin:22px 0; }
+  .fort { background:var(--accent); color:var(--fond); border-radius:14px;
+          padding:20px 22px; margin:22px 0; }
+  .fort strong { color:var(--fond); }
+  table { width:100%; border-collapse:collapse; margin:18px 0; font-size:.95em; }
+  th, td { text-align:left; padding:10px 12px; border-bottom:1px solid var(--trait);
+           vertical-align:top; }
+  th { font-weight:650; }
+  ul { padding-left:20px; }
+  li { margin:7px 0; }
+  code { background:var(--carte); border-radius:6px; padding:2px 6px; font-size:.9em; }
+  footer { margin-top:56px; padding-top:22px; border-top:1px solid var(--trait);
+           color:var(--doux); font-size:.9em; }
+  a { color:var(--accent); }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Conditions d'utilisation</h1>
+<p class="chapeau">Guigui YouTube MCP, outil personnel d'assistance à la publication</p>
+<p class="maj">Version 1.0, en vigueur au 17 septembre 2026</p>
+
+<div class="fort">
+<strong>L'essentiel en trois phrases.</strong> Cet outil est un projet personnel, à un seul utilisateur, qui n'est ni vendu, ni distribué, ni proposé en service. Il aide son auteur à envoyer ses propres vidéos sur sa propre chaîne YouTube, sans jamais remplacer sa décision de publier. Il est fourni tel quel, sans garantie.
+</div>
+
+<h2>Ce qu'est cet outil</h2>
+<p>Un programme exécuté localement, qui expose des outils à un assistant conversationnel afin de préparer et d'envoyer des vidéos sur la chaîne YouTube de son auteur.</p>
+<p>Il appelle exclusivement l'interface de programmation publique et officielle YouTube Data API v3, avec un jeton OAuth généré par le propriétaire de la chaîne et révocable à tout moment.</p>
+
+<h2>Ce qu'il n'est pas</h2>
+<ul>
+<li>Ce n'est pas un service en ligne. Il n'a ni site, ni serveur, ni compte à créer.</li>
+<li>Ce n'est pas un produit commercial. Il n'est ni vendu, ni loué, ni proposé à des tiers.</li>
+<li>Ce n'est pas un outil de téléchargement. Il n'extrait aucune vidéo de YouTube.</li>
+<li>Ce n'est pas un outil d'automatisation de masse. Il agit à la demande explicite de son utilisateur, vidéo par vidéo.</li>
+<li>Ce n'est pas un outil de publication au nom d'autrui. Il n'accède qu'à la chaîne de son auteur.</li>
+</ul>
+
+<h2>Qui peut l'utiliser</h2>
+<p>Son auteur, sur sa propre chaîne. L'outil n'est pas distribué et ne comporte aucun mécanisme permettant à un tiers d'y accéder ou de s'y inscrire.</p>
+
+<h2>Les règles que l'utilisateur s'engage à respecter</h2>
+<table>
+<tr><th>Engagement</th><th>Ce que cela veut dire concrètement</th></tr>
+<tr><td>Respecter les conditions de YouTube</td><td>Les règles de la communauté, les conditions des services d'API et les règles pour les développeurs s'appliquent intégralement</td></tr>
+<tr><td>Ne publier que ses propres contenus</td><td>Aucune republication d'un contenu tiers sans droit</td></tr>
+<tr><td>Respecter les droits d'auteur</td><td>Musique, images et voix utilisées avec les droits nécessaires</td></tr>
+<tr><td>Signaler les contenus générés</td><td>Lorsqu'un contenu comporte des éléments réalistes générés ou modifiés par une intelligence artificielle, il est déclaré comme tel dans les paramètres de la vidéo</td></tr>
+<tr><td>Ne pas contourner les quotas</td><td>Aucun usage de plusieurs projets, clés ou comptes pour dépasser les limites fixées par Google</td></tr>
+<tr><td>Relire avant d'envoyer</td><td>Chaque envoi est précédé d'un aperçu, et demande une confirmation explicite</td></tr>
+</table>
+
+<h2>Le fonctionnement en deux temps, et pourquoi</h2>
+<div class="carte">
+Chaque envoi se fait en deux appels. Le premier affiche un aperçu complet, sans rien envoyer : fichier, poids, titre, description, visibilité, catégorie, quota restant. Le second, qui exige une confirmation explicite, procède à l'envoi.
+<br><br>
+Ce n'est pas une précaution de forme. Une vidéo envoyée par une application qui n'a pas passé l'audit de conformité de YouTube est verrouillée en privé, sans recours possible, et doit être réimportée à la main. L'aperçu évite cette situation.
+</div>
+
+<h2>Propriété intellectuelle</h2>
+<p>Le code de cet outil est la propriété exclusive de Guilhem Mesnier. Toute reproduction, diffusion, adaptation ou utilisation, totale ou partielle, est interdite sans autorisation écrite préalable.</p>
+<p>Les contenus publiés au moyen de cet outil restent la propriété de leur auteur, dans les conditions prévues par YouTube.</p>
+
+<h2>Marques citées</h2>
+<p>YouTube et Google sont des marques déposées de Google LLC. Cet outil n'est ni affilié à Google, ni approuvé ni soutenu par Google. Aucun logo, aucune marque et aucune ressource graphique appartenant à Google n'est reproduit ici.</p>
+
+<h2>Absence de garantie</h2>
+<p>L'outil est fourni tel quel, sans garantie d'aucune sorte, expresse ou implicite, notamment quant à sa disponibilité, à son absence d'erreur ou à son adéquation à un usage particulier.</p>
+<p>Son auteur ne saurait être tenu responsable d'un dommage résultant de son usage, en particulier d'une vidéo envoyée par erreur, d'une vidéo verrouillée par YouTube, d'un dépassement de quota ou d'une modification unilatérale de l'interface de programmation par Google.</p>
+
+<h2>Suspension et fin</h2>
+<p>L'utilisateur peut cesser d'utiliser l'outil à tout moment, en révoquant l'accès depuis la page des autorisations de son compte Google, à l'adresse <code>myaccount.google.com/permissions</code>, et en supprimant les jetons de son trousseau.</p>
+<p>L'auteur peut interrompre le développement de l'outil à tout moment, sans préavis.</p>
+
+<h2>Droit applicable</h2>
+<p>Les présentes conditions sont soumises au droit français. En cas de litige, et à défaut de résolution amiable, les tribunaux français sont compétents.</p>
+
+<h2>Modification de ces conditions</h2>
+<p>Toute modification sera publiée sur cette page, avec une date de version mise à jour. La version en vigueur est celle qui figure en haut de page.</p>
+
+<footer>
+Guigui YouTube MCP, version 1.0.<br>
+Contact : <span id="contact"><a href="https://github.com/Ugo123456/guigui-youtube-mcp/issues">page de signalement du projet</a></span><br>
+© 2026 Guilhem Mesnier. The Guigui Concordia Ltd. Tous droits réservés.
+</footer>
+
+</main>
+</body>
+</html>

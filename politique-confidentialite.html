@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Politique de confidentialité, Guigui YouTube MCP</title>
+<style>
+  :root { color-scheme: light dark; --encre:#141517; --doux:#5b6068; --fond:#fbfbfa;
+          --carte:#ffffff; --trait:#e6e6e3; --accent:#0b5c45; }
+  @media (prefers-color-scheme: dark) {
+    :root { --encre:#eceef0; --doux:#a2a8b2; --fond:#121316; --carte:#1a1c20;
+            --trait:#2a2d33; --accent:#5eead4; }
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--fond); color:var(--encre);
+         font:16px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+         padding:0 18px; }
+  main { max-width:760px; margin:0 auto; padding:48px 0 80px; }
+  h1 { font-size:2em; line-height:1.2; margin:0 0 6px; letter-spacing:-.02em; }
+  h2 { font-size:1.22em; margin:44px 0 12px; letter-spacing:-.01em; }
+  .chapeau { color:var(--doux); margin:0 0 6px; }
+  .maj { color:var(--doux); font-size:.9em; }
+  .carte { background:var(--carte); border-radius:14px; padding:20px 22px; margin:22px 0; }
+  .fort { background:var(--accent); color:var(--fond); border-radius:14px;
+          padding:20px 22px; margin:22px 0; }
+  .fort strong { color:var(--fond); }
+  table { width:100%; border-collapse:collapse; margin:18px 0; font-size:.95em; }
+  th, td { text-align:left; padding:10px 12px; border-bottom:1px solid var(--trait);
+           vertical-align:top; }
+  th { font-weight:650; }
+  ul { padding-left:20px; }
+  li { margin:7px 0; }
+  code { background:var(--carte); border-radius:6px; padding:2px 6px; font-size:.9em; }
+  footer { margin-top:56px; padding-top:22px; border-top:1px solid var(--trait);
+           color:var(--doux); font-size:.9em; }
+  a { color:var(--accent); }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Politique de confidentialité</h1>
+<p class="chapeau">Guigui YouTube MCP, outil personnel d'assistance à la publication</p>
+<p class="maj">Version 1.0, en vigueur au 17 septembre 2026</p>
+
+<div class="fort">
+<strong>L'essentiel en trois phrases.</strong> Cet outil ne collecte aucune donnée personnelle, n'en transmet à personne, et ne dispose d'aucun serveur. Il s'exécute uniquement sur l'ordinateur de son auteur, à sa demande, et envoie des vidéos directement vers YouTube sans intermédiaire. Il n'a qu'un seul utilisateur, son auteur, sur sa propre chaîne.
+</div>
+
+<h2>Qui est responsable de cet outil</h2>
+<p>Guilhem Mesnier, personne physique, résidant en France. Cet outil est un projet personnel, sans activité commerciale, sans utilisateur autre que son auteur et sans collecte auprès de tiers.</p>
+<p>Pour toute question relative à cette politique, écrire à l'adresse indiquée en pied de page.</p>
+
+<h2>Quelles données sont traitées</h2>
+<table>
+<tr><th>Donnée</th><th>Origine</th><th>Où elle est conservée</th><th>Combien de temps</th></tr>
+<tr><td>Jeton d'accès OAuth</td><td>Google, après consentement explicite</td><td>Trousseau du système d'exploitation, protégé par le compte utilisateur de la machine</td><td>Jusqu'à révocation par l'utilisateur</td></tr>
+<tr><td>Jeton de rafraîchissement</td><td>Google, même consentement</td><td>Même trousseau</td><td>Jusqu'à révocation</td></tr>
+<tr><td>Identifiant et secret de l'application</td><td>Console Google Cloud</td><td>Même trousseau</td><td>Jusqu'à suppression manuelle</td></tr>
+<tr><td>Compteur de quota</td><td>Calculé localement</td><td>Fichier local, sur la machine</td><td>Remis à zéro chaque jour</td></tr>
+<tr><td>Fichiers vidéo</td><td>Créés par l'utilisateur</td><td>Sur sa machine, puis envoyés à YouTube</td><td>Non conservés par l'outil</td></tr>
+</table>
+
+<div class="carte">
+<strong>Aucune donnée d'une autre personne n'est traitée.</strong> L'outil n'accède qu'à la chaîne de son auteur, par un jeton que celui-ci a lui-même généré. Il ne lit aucun profil, ne collecte aucun commentaire, et n'établit aucun profil de spectateur.
+</div>
+
+<h2>À quoi servent ces données</h2>
+<ul>
+<li>Le jeton d'accès sert exclusivement à s'authentifier auprès de l'interface de programmation YouTube.</li>
+<li>Le jeton de rafraîchissement sert à renouveler le premier sans repasser par le navigateur.</li>
+<li>Le compteur de quota sert à avertir avant d'atteindre la limite quotidienne fixée par Google.</li>
+</ul>
+<p>Aucune de ces données ne sert à de la publicité, à de la mesure d'audience, à du profilage ou à de la revente.</p>
+
+<h2>À qui les données sont transmises</h2>
+<p><strong>À personne, sauf à YouTube.</strong> Les appels partent de la machine de l'auteur vers les serveurs de Google, sans serveur intermédiaire, sans service tiers d'analyse et sans hébergement.</p>
+<p>Le traitement réalisé par Google relève de ses propres conditions et de sa propre politique de confidentialité, sur lesquelles cet outil n'a aucune prise.</p>
+
+<h2>Cookies et traceurs</h2>
+<p>Aucun. L'outil n'est pas un site web, ne sert aucune page et ne dépose aucun cookie. Cette page elle-même ne contient ni script, ni traceur, ni ressource externe.</p>
+
+<h2>Sécurité</h2>
+<ul>
+<li>Les jetons sont rangés dans le trousseau du système d'exploitation, chiffré et protégé par le compte utilisateur.</li>
+<li>Aucun jeton n'est écrit en clair dans un fichier de configuration, dans un journal ou dans un dépôt de code.</li>
+<li>Les échanges avec YouTube passent exclusivement par une connexion chiffrée.</li>
+<li>L'outil n'ouvre aucun port et n'accepte aucune connexion entrante.</li>
+</ul>
+
+<h2>Comment révoquer l'accès</h2>
+<p>À tout moment, depuis la page des autorisations du compte Google, à l'adresse <code>myaccount.google.com/permissions</code>. La révocation rend l'outil immédiatement inopérant. Aucune démarche auprès de l'auteur n'est nécessaire.</p>
+<p>Les jetons peuvent également être effacés du trousseau avec la commande <code>security delete-generic-password</code>.</p>
+
+<h2>Droits des personnes</h2>
+<p>Le règlement général sur la protection des données reconnaît des droits d'accès, de rectification, d'effacement, de limitation, d'opposition et de portabilité.</p>
+<p>En pratique, aucune donnée relative à une personne autre que l'auteur n'étant traitée, ces droits n'ont pas d'objet ici. Si une personne estime néanmoins qu'une donnée la concernant serait traitée, elle peut écrire à l'adresse de contact, et une réponse lui sera apportée dans un délai d'un mois.</p>
+
+<h2>Modification de cette politique</h2>
+<p>Toute modification sera publiée sur cette page, avec une date de version mise à jour. La version en vigueur est celle qui figure en haut de page.</p>
+
+<footer>
+Guigui YouTube MCP, version 1.0.<br>
+Contact : <span id="contact"><a href="https://github.com/Ugo123456/guigui-youtube-mcp/issues">page de signalement du projet</a></span><br>
+© 2026 Guilhem Mesnier. The Guigui Concordia Ltd. Tous droits réservés.<br>
+YouTube et Google sont des marques déposées de Google LLC. Cet outil n'est ni affilié à Google, ni approuvé ni soutenu par Google.
+</footer>
+
+</main>
+</body>
+</html>
